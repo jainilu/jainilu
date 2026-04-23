@@ -1,5 +1,12 @@
-## Hi there 👋
+## <p align="center">Hi 👋, I'm Jainil Udani</p>
 
+
+<p align="center">I am a junior at Texas A&M University studying Computer Engineering</p>
+
+
+
+- 🌱 I’m currently learning VLSI and machine learning
+- 📫 How to reach me: jainil.udani@gmail.com
 <!--
 **jainilu/jainilu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
